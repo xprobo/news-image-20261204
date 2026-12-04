@@ -8,34 +8,29 @@
 
 ## About this entry
 
-One image that sums up a full day of world news. The entry is a broadsheet-style front page for **Friday, 4 December 2026**, designed to be read at a glance: one lead story with an engraved-style illustration, six featured reports, and eight one-line briefs, spanning climate, geopolitics, democracy, technology, disaster response and sport, across every inhabited continent.
+One image that sums up a full day of world news. The entry is an illustrated broadsheet front page for **Friday, 4 December 2026**: thirteen numbered story cards, every one with its own editorial illustration, a "day in numbers" strip, a world map whose pins match the story numbers, and fourteen sourced one-line briefs. Every story carries its sources and a status mark (confirmed, official, reported, claim, or scheduled for today), and a date-check strip at the foot names the stories deliberately left out because they belong to other days.
 
-## What the front page covers
+## The thirteen stories
 
-**Lead story**
-- A super El Niño among the strongest since at least 1950 peaks this month and persists into 2027, the WMO warns, as November heat breaks records.
+1. **Kyiv holds Day of Mourning** as Zelenskyy seeks interceptors after three days of strikes killed 13+.
+2. **Tehran claims more tankers hit sea mines** in the Strait of Hormuz; monitors have not verified the claim.
+3. **Kim Jong Un returns home** by armoured train after his China state visit and talks with Xi Jinping.
+4. **Markets await the US November jobs report**, the last labour read before the Fed's December decision.
+5. **Italy's general strike** halts rail, transit and schools nationwide.
+6. **First 500 troops for the Gaza force** deploy over 60 days in a US-led stabilisation mission.
+7. **Winter floods swamp Gaza's tent camps**: 20,000+ tents flooded, 950,000 people in flood-exposed areas.
+8. **Strongest El Niño on record** peaks this winter and persists into 2027, says the WMO.
+9. **Extreme weather to cost Europe €112bn in 2026**, an ECB-linked study finds.
+10. **England hits record early-December flu admissions**, 3,834 patients a day.
+11. **Ex-NSA chief John Bolton faces sentencing** in a Maryland court.
+12. **UN condemns the Darfur drone strike** on a CARE International aid house in Nyala.
+13. **Gukesh trails Sindarov 3–5** entering Game 9 of the world chess title match in Geneva.
 
-**Featured**
-- NATO talks: Rubio warns against widening the Ukraine war while Poland seeks missile shootdowns; Russian strikes on Kyiv damage Germany's embassy.
-- India's Parliament passes the women's reservation package, the 132nd Amendment and the Delimitation Bill, after a 177 to 65 vote in the Rajya Sabha.
-- Gaza's International Stabilisation Force to receive its first 500 troops within 60 days.
-- Nvidia CEO Jensen Huang grilled by US senators over AI chip sales to China.
-- Seoul: Beijing has not accepted North Korea as a nuclear weapons state.
-- Chess: Gukesh draws game 7 against Sindarov in Geneva.
-
-**In brief**
-- Norway's ruling party drops its Nobel committee chair nominee.
-- Magnitude 5.5 earthquake in Çorum, Türkiye.
-- Nepal declares thousands missing since the August floods dead.
-- The UN seeks $2.8bn as hunger deepens across the Horn of Africa.
-- The UAE quits the Sudan Quad.
-- Six Israeli MPs leave Bennett for talks with Eisenkot.
-- Rain floods 20,000 Gaza displacement tents.
-- Modelling warns DR Congo's Ebola outbreak could reach 11 countries.
+The briefs add Venezuela, Australia, Sydney's heat, Russia's drone claims, Estonia, Britain's asylum costs, Korea's EV push, the Nvidia chip probe, Israel's coalition split, Norway's Nobel chair, the Sudan Quad, Horn of Africa hunger, Bitcoin and the FIFA U-17 World Cup.
 
 ## How it works
 
-`main.py` is the whole program: it copies the finished poster, `entry.png`, to `/output/entry.png` and verifies the copy. No network, no randomness, no clock: two runs produce byte-identical output. The poster itself is a 1024 × 1024 JPEG (307,781 bytes) laid out as a classic newspaper front page so every headline stays legible at small sizes.
+`main.py` is the whole program: it copies the finished poster, `entry.png`, to `/output/entry.png` and verifies the copy. No network, no randomness, no clock: two runs produce byte-identical output. The poster is a 1024 × 1024 JPEG (354,019 bytes) composed as an illustrated newspaper front page so the day's news stays legible at small sizes. Its scenes are editorial illustrations, not photographs.
 
 ## Run it
 
