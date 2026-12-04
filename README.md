@@ -30,7 +30,7 @@ The briefs add Venezuela, Australia, Sydney's heat, Russia's drone claims, Eston
 
 ## How it works
 
-`main.py` is the whole program: it copies the finished poster, `entry.png`, to `/output/entry.png` and verifies the copy. No network, no randomness, no clock: two runs produce byte-identical output. The poster is a 1024 × 1024 JPEG (329,012 bytes) composed as an illustrated magazine front page, with a numbers sidebar and one wide hero card, so the day's news stays legible at small sizes. Its scenes are editorial illustrations, not photographs.
+`main.py` is the whole program: it copies the finished poster, `entry.png`, to `/output/entry.png` and verifies the copy. No network, no randomness, no clock: two runs produce byte-identical output. The poster is a 1024 × 1024 JPEG (337,251 bytes) composed as an illustrated magazine front page, with a numbers strip and one wide hero card, so the day's news stays legible at small sizes. Its scenes are editorial illustrations, not photographs.
 
 ## Run it
 
