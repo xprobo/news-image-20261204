@@ -8,7 +8,7 @@
 
 ## About this entry
 
-One image that sums up a full day of world news. The entry is an illustrated broadsheet front page for **Friday, 4 December 2026**: a giant date masthead with a UTC day ticker, a six-figure "day in numbers" strip, three hero cards and ten further story cards in two rows of five, every card with its own editorial illustration, a world map whose numbered pins match the story numbers, and fourteen sourced one-line briefs that continue the same numbering to 27 items in all. Every story carries its sources and a status mark (confirmed, official, reported, claim, or scheduled for today), and a date-check strip at the foot names the stories deliberately left out because they belong to other days.
+One image that sums up a full day of world news. The entry is an illustrated broadsheet front page for **Friday, 4 December 2026**: a giant date masthead with a UTC day ticker, a six-figure "day in numbers" strip, three hero cards and twelve further story cards in three rows of four, every card with its own editorial illustration, a world map whose numbered pins match the story numbers, and twenty-five sourced one-line briefs that continue the same numbering to 40 items in all. Every story carries its sources and a status mark (confirmed, official, reported, claim, or scheduled for today), and a date-check strip at the foot names the stories deliberately left out because they belong to other days.
 
 ## The thirteen stories
 
@@ -25,12 +25,14 @@ One image that sums up a full day of world news. The entry is an illustrated bro
 11. **Ex-NSA chief John Bolton faces sentencing** in a Maryland court.
 12. **UN condemns the Darfur drone strike** on a CARE International aid house in Nyala.
 13. **Gukesh trails Sindarov 3–5** entering Game 9 of the world chess title match in Geneva.
+14. **Mercosur summit in Montevideo**: Argentina takes the rotating presidency under Milei as Lula warns the bloc is at a "red line".
+15. **India's central bank surprises with a 50-point rate hike** to 6.00% after October inflation printed above its band.
 
-The briefs add Venezuela, Australia, Sydney's heat, Russia's drone claims, Estonia, Britain's asylum costs, Korea's EV push, the Nvidia chip probe, Israel's coalition split, Norway's Nobel chair, the Sudan Quad, Horn of Africa hunger, Bitcoin and the FIFA U-17 World Cup.
+The briefs add Venezuela, Australia, Sydney's heat, Russia's drone claims, Estonia, Britain's asylum costs, Korea's EV push, the Nvidia chip probe, Israel's coalition split, Norway's Nobel chair, the Sudan Quad, Horn of Africa hunger, Bitcoin, the FIFA U-17 World Cup, Wall Street's selloff on the jobs print, the Abu Dhabi F1 finale, DR Congo's offensive toward Uvira, Tunisia's boat sinking, Madagascar's arrest warrant for its ex-president, and more, each with its source.
 
 ## How it works
 
-`main.py` is the whole program: it copies the finished poster, `entry.png`, to `/output/entry.png` and verifies the copy byte for byte. No network, no randomness, no clock: two runs produce byte-identical output. The poster is a 1024 × 1024 JPEG (404,367 bytes) composed as an illustrated broadsheet front page, with a 90 px date, a six-figure numbers strip and thirteen illustrated cards, so the day, the key figures and the top stories stay legible at small sizes. Its scenes are editorial illustrations, not photographs.
+`main.py` is the whole program: it copies the finished poster, `entry.png`, to `/output/entry.png` and verifies the copy byte for byte. No network, no randomness, no clock: two runs produce byte-identical output. The poster is a 1024 × 1024 JPEG (424,889 bytes) composed as an illustrated broadsheet front page, with a 90 px date, a six-figure numbers strip and fifteen illustrated cards, so the day, the key figures and the top stories stay legible at small sizes. Its scenes are editorial illustrations, not photographs.
 
 ## Run it
 
