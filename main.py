@@ -1,27 +1,39 @@
-#!/usr/bin/env python3
-"""Entry untuk make.fun news-image-20261204: menyalin poster berita
-yang tersimpan di repo ke /output/entry.png, lalu memeriksa hasil
-salinannya. Deterministik, tanpa jaringan: berkas yang sama ditulis
-setiap kali dijalankan dan ukuran hasil salinan selalu diperiksa.
+"""Entry program for the make.fun news-image-20261204 bounty.
+
+The poster itself is the file entry.png next to this program: a 1024 x 1024
+JPEG (404,367 bytes) that sums up the world news of Friday, 4 December 2026
+in one image. This program copies that poster to /output/entry.png and
+verifies the copy byte for byte. It uses no network, no randomness and no
+clock, so two runs produce byte-identical output.
 """
+
+import hashlib
 import os
-import shutil
+import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SRC = os.path.join(HERE, "entry.png")
-DST = "/output/entry.png"
+SOURCE = os.path.join(HERE, "entry.png")
+TARGET = "/output/entry.png"
 
 
-def main():
-    os.makedirs(os.path.dirname(DST), exist_ok=True)
-    shutil.copyfile(SRC, DST)
-    want = os.path.getsize(SRC)
-    got = os.path.getsize(DST)
-    if got != want:
-        raise SystemExit("ukuran hasil salinan tidak sama: %s != %s"
-                         % (got, want))
-    print("entry.png written: %d bytes" % got)
+def main() -> int:
+    if not os.path.isfile(SOURCE):
+        print(f"poster not found: {SOURCE}", file=sys.stderr)
+        return 1
+    with open(SOURCE, "rb") as handle:
+        data = handle.read()
+    digest = hashlib.sha256(data).hexdigest()
+    os.makedirs(os.path.dirname(TARGET), exist_ok=True)
+    with open(TARGET, "wb") as handle:
+        handle.write(data)
+    with open(TARGET, "rb") as handle:
+        written = handle.read()
+    if written != data or hashlib.sha256(written).hexdigest() != digest:
+        print("verification failed: output differs from the poster", file=sys.stderr)
+        return 1
+    print(f"wrote {TARGET}: {len(written)} bytes, sha256 {digest}")
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
